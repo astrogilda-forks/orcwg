@@ -15,7 +15,7 @@ Shipped:
 
 ## Abstract
 
-This paper is for the compliance leads and engineers of a manufacturer that places a product with digital elements on the EU market when the product is, or contains, an AI system. That includes open source projects that do so in the course of a commercial activity. It answers one question: what must such a manufacturer show under the Cyber Resilience Act (CRA) and the AI Act, and where can one piece of evidence serve both?
+This paper is for open source stewards and the publishers of open-weights models, and covers a manufacturer only where it depends on them for a product with digital elements that it places on the EU market and that is, or contains, an AI system. That includes open source projects that do so in the course of a commercial activity. It answers one question: what must such a manufacturer show under the Cyber Resilience Act (CRA) and the AI Act, and where can one piece of evidence serve both?
 
 For eight areas (cybersecurity requirements, components, recording activity, reporting, technical documentation, information to users, updates and changes, and open source) the paper gives the provision of each act, the role that holds the duty, the evidence that shows it was met and who can check that evidence. It gives the date from which each duty applies, and it marks where the texts let one document or procedure serve both acts and where they part. It ends with the questions the two texts leave open, as input to the Commission's guidance and to the harmonised standards.
 
